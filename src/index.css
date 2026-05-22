@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --color-light-bg: #F7F8FA;
+  --color-light-sidebar: #111B30;
+  --color-dark-bg: #1A1715;
+  
+  --sidebar-width-web: 240px;
+  --topbar-height-web: 64px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--color-light-bg);
+  color: #1A1715;
+}
+
+/* Base tailwind layers */
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
